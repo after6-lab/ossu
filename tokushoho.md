@@ -7,7 +7,7 @@ permalink: /tokushoho/
 
 | 項目 | 内容 |
 |---|---|
-| 販売業者 | 【本名】（屋号：after6 Lab） |
+| 販売業者 | 髙津智彦（屋号：after6 Lab） |
 | 所在地 | 請求があった場合に遅滞なく開示いたします。下記のメールアドレスまでご連絡ください。 |
 | 電話番号 | 請求があった場合に遅滞なく開示いたします。下記のメールアドレスまでご連絡ください。 |
 | メールアドレス | [after6lab.support+ossu@gmail.com](mailto:after6lab.support+ossu@gmail.com) |
