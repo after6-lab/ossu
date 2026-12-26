@@ -32,7 +32,7 @@ permalink: /
 
 開発
 
-<img src="/ossu/images/after6lab_logo.png" alt="after6 Lab" width="180" style="border-radius:8px">
+<img src="/ossu/images/after6lab_logo_dark.png" alt="after6 Lab" width="180" style="border-radius:8px">
 
 after6 Lab は、個人で開発しています。App Store の販売元には、開発者の名前が出ます。
 
