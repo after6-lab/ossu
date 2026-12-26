@@ -1,5 +1,6 @@
 # ossu
-Support pages for the iPhone app "Ossu" by after6 Lab.
+Moved to https://github.com/ahiahi6lab/ossu
 
-- App Store: https://apps.apple.com/jp/app/id6845012451
-- Web: https://after6-lab.github.io/ossu/
+This repository only forwards old links to the new pages.
+
+- Web: https://ahiahi6lab.github.io/ossu/
