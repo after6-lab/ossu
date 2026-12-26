@@ -12,7 +12,7 @@ permalink: /
 - ツアーの日程や、第2希望・第3希望もまとめて管理
 - 入れた予定や写真は、あなたの iPhone の中だけに保存（アカウント登録・広告・追跡なし）
 
-App Store：準備中です
+[App Store で推ッスを見る](https://apps.apple.com/jp/app/id6845012451)
 
 ## 決まりごと
 
@@ -24,7 +24,9 @@ App Store：準備中です
 
 - [サポート（よくある質問・お問い合わせ）](/ossu/support/)
 
-開発：after6 Lab
+開発
+
+<img src="/ossu/images/after6lab_logo.png" alt="after6 Lab" width="180" style="border-radius:8px">
 
 
 ---
