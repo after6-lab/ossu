@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}（新しいページに移りました）</title>
+<link rel="canonical" href="{{ page.moved_to }}">
+<meta http-equiv="refresh" content="0; url={{ page.moved_to }}">
+<script>location.replace("{{ page.moved_to }}" + location.hash);</script>
+</head>
+<body style="font-family:sans-serif;line-height:1.8;padding:24px">
+<p>このページは、新しい場所に移りました。自動で開かないときは、下のリンクを押してください。</p>
+<p><a href="{{ page.moved_to }}">{{ page.title }}</a></p>
+</body>
+</html>
