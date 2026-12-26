@@ -1,3 +1,14 @@
 title: 推ッス
-description: 推し活の申込・当落・支払いを逃さない iPhone アプリ（after6 Lab）
+description: 推し活の申込・当落・支払いの締切をまとめて、前もってお知らせする iPhone アプリ（after6 Lab）
 lang: ja
+twitter:
+  card: summary_large_image
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /images/ogp.png
+        width: 1200
+        height: 630
+        alt: 推ッス 申込・当落・支払いを前もってお知らせ
